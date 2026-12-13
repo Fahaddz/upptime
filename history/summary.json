@@ -45,17 +45,17 @@
     "url": "$GLANCE",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "glance",
-    "status": "down",
-    "uptime": "88.46%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "up",
+    "uptime": "88.45%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.95%",
     "uptimeMonth": "99.45%",
-    "uptimeYear": "88.46%",
-    "time": 670,
-    "timeDay": 2229,
-    "timeWeek": 973,
-    "timeMonth": 687,
-    "timeYear": 670,
+    "uptimeYear": "88.45%",
+    "time": 669,
+    "timeDay": 1676,
+    "timeWeek": 928,
+    "timeMonth": 683,
+    "timeYear": 669,
     "dailyMinutesDown": {
       "2026-11-01": 1130,
       "2026-10-31": 1440,
@@ -66,7 +66,8 @@
       "2026-11-11": 1440,
       "2026-11-10": 1440,
       "2026-11-09": 1440,
-      "2026-11-08": 49
+      "2026-11-08": 49,
+      "2026-12-13": 5
     }
   },
   {
