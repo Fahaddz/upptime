@@ -1,7 +1,7 @@
 url: $PROXMOX
 status: up
 code: 200
-responseTime: 650
-lastUpdated: 2026-12-15T16:19:17.330Z
+responseTime: 499
+lastUpdated: 2026-12-16T10:01:12.073Z
 startTime: 2026-09-30T12:29:46.830Z
 generator: Upptime <https://github.com/upptime/upptime>
