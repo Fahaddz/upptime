@@ -4,22 +4,23 @@
     "url": "$PROXMOX",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "proxmox",
-    "status": "up",
-    "uptime": "95.58%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "95.61%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "95.58%",
-    "time": 624,
-    "timeDay": 748,
-    "timeWeek": 696,
-    "timeMonth": 650,
-    "timeYear": 624,
+    "uptimeYear": "95.61%",
+    "time": 618,
+    "timeDay": 400,
+    "timeWeek": 566,
+    "timeMonth": 632,
+    "timeYear": 618,
     "dailyMinutesDown": {
       "2026-11-01": 1130,
       "2026-10-31": 1440,
       "2026-10-30": 1440,
-      "2026-10-29": 1189
+      "2026-10-29": 1189,
+      "2026-12-21": 0
     }
   },
   {
@@ -35,7 +36,7 @@
     "uptimeYear": "100.00%",
     "time": 544,
     "timeDay": 632,
-    "timeWeek": 517,
+    "timeWeek": 528,
     "timeMonth": 473,
     "timeYear": 544,
     "dailyMinutesDown": {}
@@ -45,17 +46,17 @@
     "url": "$GLANCE",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "glance",
-    "status": "up",
-    "uptime": "89.51%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "89.58%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "89.51%",
-    "time": 666,
-    "timeDay": 811,
-    "timeWeek": 629,
-    "timeMonth": 688,
-    "timeYear": 666,
+    "uptimeYear": "89.58%",
+    "time": 660,
+    "timeDay": 422,
+    "timeWeek": 550,
+    "timeMonth": 670,
+    "timeYear": 660,
     "dailyMinutesDown": {
       "2026-11-01": 1130,
       "2026-10-31": 1440,
@@ -66,7 +67,8 @@
       "2026-11-11": 1440,
       "2026-11-10": 1440,
       "2026-11-09": 1440,
-      "2026-11-08": 49
+      "2026-11-08": 49,
+      "2026-12-21": 0
     }
   },
   {
@@ -82,7 +84,7 @@
     "uptimeYear": "100.00%",
     "time": 604,
     "timeDay": 129,
-    "timeWeek": 279,
+    "timeWeek": 282,
     "timeMonth": 280,
     "timeYear": 604,
     "dailyMinutesDown": {}
@@ -100,7 +102,7 @@
     "uptimeYear": "100.00%",
     "time": 367,
     "timeDay": 389,
-    "timeWeek": 305,
+    "timeWeek": 300,
     "timeMonth": 310,
     "timeYear": 367,
     "dailyMinutesDown": {}
