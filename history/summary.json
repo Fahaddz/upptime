@@ -4,22 +4,23 @@
     "url": "$PROXMOX",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "proxmox",
-    "status": "down",
+    "status": "up",
     "uptime": "96.07%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.69%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "96.07%",
     "time": 645,
-    "timeDay": 1362,
-    "timeWeek": 836,
-    "timeMonth": 690,
+    "timeDay": 1219,
+    "timeWeek": 821,
+    "timeMonth": 689,
     "timeYear": 645,
     "dailyMinutesDown": {
       "2026-11-01": 1130,
       "2026-10-31": 1440,
       "2026-10-30": 1440,
-      "2026-10-29": 1189
+      "2026-10-29": 1189,
+      "2026-12-31": 4
     }
   },
   {
